@@ -1,6 +1,6 @@
 # Mission Instructions
 ### lesson objective
-> `mxWeb` is just thinly wrapped HTML\CSS.
+> `mxWeb` is just thinly wrapped HTML/CSS.
 
 ### background
 `mxWeb` syntax parallels HTML syntax.
