@@ -32,7 +32,7 @@ Note that the function `helper/find-and-set` is not itself the `onclick` event h
 
 > We have to call `helper/find-and-set`!
 
-Another hint. A "hello, world" exercise might be to add a simpler bit of mxWeb DOM. Find "Your buttin code here" in the [source](https://github.com/kennytilton/mxweb-trainer/blob/main/cljs/src/main/mxweb_trainer/mission/just_html.cljs) and add:
+Another hint. A "hello, world" exercise might be to add a simpler bit of mxWeb DOM. Find "Your button code here" in the [source](https://github.com/kennytilton/mxweb-trainer/blob/main/cljs/src/main/mxweb_trainer/mission/just_html.cljs) and add:
 
 ```
 (span "Hi, Mom")
