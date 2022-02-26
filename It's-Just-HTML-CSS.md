@@ -28,15 +28,24 @@ Some hints. In HTML, we would write the pseudo-code:
 </button>
 ```
 
-Note that the function `helper/find-and-set` is not itself the onclick event handler. Instead, it _returns_ a function, the event handler.
+Note that the function `helper/find-and-set` is not itself the `onclick` event handler. Instead, it _returns_ the needed event handler, so we have to call it.
 
-So how can you complete this mission? As we said ^^^, you need to add a button right here.
+> We have to call `helper/find-and-set`!
 
-The syntax for all mxWeb "tag" functions parallels that of HTML. Where HTML has: <tag attributes*>content</tag> mxWeb has: (tag {optional CLJS attributes map} content*). So to add a SPAN after +;;; --- your code here ----+, we might insert the code:
+Another hint. A "hello, world" exercise might be to add a simpler bit of mxWeb DOM. Find "Your code here" in the [source](https://github.com/kennytilton/mxweb-trainer/blob/main/cljs/src/main/mxweb_trainer/mission/just_html.cljs) and add:
 
+```
 (span "Hi, Mom")
-...or...
+```
+
+A second warm-up exercise:
+```
 (span {:style "color:red;font-size:2em"
        :onclick (fn [e] (prn "onclick sees:" e))} "Hi, Mom!")
+```
 
- 
+So now just translate the HTML in the first hint based on the examples in the second hint, and accomplish your first mission.
+
+### Tech notes for the reactive cognoscenti
+1. The mxWeb programmer does not need to think about so-called "view functions", or dividing their view hierarchies up into reasonable sized chunks; mxWeb manages each DOM element separately. Even where we see a `(div ...)` with many children, behind the scenes mxWeb maintains each DOM node separately, so a change, say, to the `disabled` attribute of a child element in a large tree never requires any more code than directly altering that attribute of that DOM element.
+2. Put differently, mxWeb does not involve VDOM. Long-lived _proxy_ CLJS or JS objects are created and stay around to manage their DOM counterparts.
