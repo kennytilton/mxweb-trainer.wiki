@@ -1,31 +1,24 @@
 # Mission Instructions
 
-If you look around you will see a lot of code unrelated to the mission, including snazzy reactive code, none of which will make a lot of sense yet. Please ignore. Just read on for simpler stuff that will help you to complete this
+If you look around https://github.com/kennytilton/mxweb-trainer/blob/main/cljs/src/main/mxweb_trainer/mission/just_html.cljs[this mission's source], you will see a lot of unrelated code just to show off a bit, including snazzy reactive code, none of which will make a lot of sense yet. Please ignore. Just read on for simpler stuff that will help you to complete this
 mission and take home the message:
-    ;;
-    ;;                mxWeb is just HTML/CSS
-    ;;
 
-To complete the mission, you can just add code right here to create
-    ;; an mxWeb button with an onclick handler that we will provide for you.
-    ;;
-    ;; The HTML button syntax we have in mind might look like this in pseudo mixed JS/CLJS:
-    ;;
-    ;;    <button onclick=helper/find-and-set(:dum-dum, :success, true)>Claim Mission</button>
-    ;;
-    ;; Note that the function helper/find-and-set is not itself the onclick event handler.
-    ;; Instead, it returns a function, the event handler.
-    ;;
-    ;; So how can you complete this mission? As we said ^^^, you need to add a button right here.
-    ;;
-    ;; The syntax for all mxWeb "tag" functions parallels that of HTML.
-    ;; Where HTML has: <tag attributes*>content</tag>
-    ;; mxWeb has: (tag {optional CLJS attributes map} content*).
-    ;;
-    ;; So to add a SPAN here, we might have:
-    ;;    (span "Hi, Mom")
-    ;;    ...or...
-    ;;    (span {:style "color:red;font-size:2em"
-    ;;           :onclick (fn [e] (prn "onclick sees:" e))} "Hi, Mom!")
-    ;;
-    ;; Ready?
+NOTE: mxWeb is just thinly wrapped HTML/CSS
+
+
+To complete the mission, you can just add code right here to create an mxWeb button with an onclick handler which will be provided. The HTML button syntax we have in mind might look like this in pseudo mixed JS/CLJS:
+
++<button onclick=helper/find-and-set(:dum-dum, :success, true)>Claim Mission</button>+
+
+Note that the function `helper/find-and-set` is not itself the onclick event handler. Instead, it returns a function, the event handler.
+
+So how can you complete this mission? As we said ^^^, you need to add a button right here.
+
+The syntax for all mxWeb "tag" functions parallels that of HTML. Where HTML has: <tag attributes*>content</tag> mxWeb has: (tag {optional CLJS attributes map} content*). So to add a SPAN after +;;; --- your code here ----+, we might insert the code:
+
+(span "Hi, Mom")
+...or...
+(span {:style "color:red;font-size:2em"
+       :onclick (fn [e] (prn "onclick sees:" e))} "Hi, Mom!")
+
+ 
