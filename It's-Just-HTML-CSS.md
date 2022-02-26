@@ -6,7 +6,7 @@
 `mxWeb` syntax parallels HTML syntax.
 
 * HTML tags such as `DIV` and `SPAN` are mxWeb functions `div` and `span`;
-* HTML tag syntax mirrors mxWeb function signatures:
+* `mxWeb` tag function signatures mirror HTML tag syntax:
   * HTML: <_tag_ _attributes_\*> _content_* </_tag_>
   * mxWeb: (_tag_ {_HTML-attributes\*_} {_custom-attributes*_} _content_*)
 
