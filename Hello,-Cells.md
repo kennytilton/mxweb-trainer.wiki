@@ -3,7 +3,7 @@ In the [first mission](https://github.com/kennytilton/mxweb-trainer/wiki/It's-Ju
 In this mission, we learn how `mxWeb` leverages the `Matrix` reactive engine to make dynamic applications easy, without much of a framework to learn. And especially without Flux-pattern libraries such as Redux or Vuex. Yay.
 
 ### lesson objective
-> simple GUI dynamism by connecting `mxWeb` to `Matrix` reactive `cells`
+> Achieving simple GUI dynamism by using simple `Matrix` reactive `cells`.
 
 ### background
 This mission starter code already includes working, reactive examples. The examples show the DOM updating "magically" as the content of the clock changes. 
