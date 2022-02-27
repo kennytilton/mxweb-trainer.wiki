@@ -36,9 +36,9 @@ Some hints. In HTML, we would write the pseudo-code:
 </button>
 ```
 
-Note that the function `helper/find-and-set` is not itself the `onclick` event handler. Instead, it _returns_ the needed event handler, so we have to call it.
+Note that the function `helper/find-and-set` is not itself the `onclick` event handler. Instead, it _returns_ the needed event handler. So we have to call it to get the `onclick` function.
 
-> We have to call `helper/find-and-set`!
+> n.b! We have to call `helper/find-and-set`!
 
 Another hint. A "hello, world" exercise might be to add a simpler bit of mxWeb DOM. Find "Your button code here" in the [source](https://github.com/kennytilton/mxweb-trainer/blob/main/cljs/src/main/mxweb_trainer/mission/just_html.cljs) and add:
 
@@ -52,7 +52,7 @@ A second warm-up exercise:
        :onclick (fn [e] (prn "onclick sees:" e))} "Hi, Mom!")
 ```
 
-So now just translate the HTML in the first hint, emulating the warm-up exercises, and accomplish your first mission!
+So now just translate the HTML in the first hint, emulating the warm-up exercises, and you will accomplish your first mission!
 
 ### Tech notes for the reactive cognoscenti
 1. The mxWeb programmer does not need to think about so-called "view functions", or dividing their view hierarchies up into reasonable sized chunks; mxWeb manages each DOM element separately. Even where we see a `(div ...)` with many children, behind the scenes mxWeb maintains each DOM node separately, so a change, say, to the `disabled` attribute of a child element in a large tree never requires any more code than directly altering that attribute of that DOM element.
