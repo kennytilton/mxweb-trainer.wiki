@@ -1,4 +1,4 @@
-In the first mission, we learned that mxWeb at bottom is just HTML and CSS.
+In the [first mission](https://github.com/kennytilton/mxweb-trainer/wiki/It's-Just-HTML-CSS), we learned that mxWeb at bottom is just HTML and CSS.
 
 Yawn. But in this mission, we see how `mxWeb` leverages the `Matrix` reactive engine to make dynamic applications easy, without much of a framework to learn. And especially without Flux-pattern libraries such as Redux or Vuex. Yay.
 
