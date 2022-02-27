@@ -1,6 +1,6 @@
-In the [first mission](https://github.com/kennytilton/mxweb-trainer/wiki/It's-Just-HTML-CSS), we learned that mxWeb at bottom is just HTML and CSS.
+In the [first mission](https://github.com/kennytilton/mxweb-trainer/wiki/It's-Just-HTML-CSS), we learned that mxWeb at bottom is just HTML and CSS. Yawn. 
 
-Yawn. But in this mission, we see how `mxWeb` leverages the `Matrix` reactive engine to make dynamic applications easy, without much of a framework to learn. And especially without Flux-pattern libraries such as Redux or Vuex. Yay.
+In this mission, we learn how `mxWeb` leverages the `Matrix` reactive engine to make dynamic applications easy, without much of a framework to learn. And especially without Flux-pattern libraries such as Redux or Vuex. Yay.
 
 ### lesson objective
 > simple GUI dynamism by connecting `mxWeb` to `Matrix` reactive `cells`
