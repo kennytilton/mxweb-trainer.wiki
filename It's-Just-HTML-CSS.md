@@ -48,4 +48,4 @@ So now just translate the HTML in the first hint, emulating the warm-up exercise
 
 ### Tech notes for the reactive cognoscenti
 1. The mxWeb programmer does not need to think about so-called "view functions", or dividing their view hierarchies up into reasonable sized chunks; mxWeb manages each DOM element separately. Even where we see a `(div ...)` with many children, behind the scenes mxWeb maintains each DOM node separately, so a change, say, to the `disabled` attribute of a child element in a large tree never requires any more code than directly altering that attribute of that DOM element.
-2. Put differently, mxWeb does not involve VDOM. Long-lived _proxy_ CLJS or JS objects are created and stay around to manage their DOM counterparts.
+2. Put differently, mxWeb does not involve VDOM. Instead, we instantiate long-lived _proxy_ CLJS objects that _stay around_ to manage their DOM counterparts. These proxy objects leverage the reactive power of [Matrix](https://github.com/kennytilton/matrix/wiki/introduction) to build efficient, dynamic web pages.
