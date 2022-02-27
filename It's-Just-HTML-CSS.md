@@ -8,7 +8,15 @@
 * HTML tags such as `DIV` and `SPAN` are mxWeb functions `div` and `span`;
 * `mxWeb` tag function signatures mirror HTML tag syntax:
   * HTML: <_tag_ _attributes_\*> _content_* </_tag_>
-  * mxWeb: (_tag_ {_HTML-attributes\*_} {_custom-attributes*_} _content_*)
+  * mxWeb: (_tag_ [{_HTML-attributes\*_} [{_custom-attributes*_}]] _content_*)
+
+If you do not like mentally parsing [Bauckus-Naur](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form), the square brackets translate to all these being legal:
+
+* `(span "Hi, Mom!")`
+* `(span {:style "color:red"} "Hi, Mom!")`
+* `(span {} {:birthday "March 4, 1953"} "Hi, Mom!")`
+* ...but not `(span {} {:style "color:red"} "Hi, Mom!")` because mxWeb will not pass the `color` along to the DOM;
+* ...and `(span {:birthday "March 4, 1953"} "Hi, Mom!")` because mxWeb will not know how to tell the DOM about Mom's birthday.
 
 ### mission requirement
 To complete this mission, we need to add one button to the "It's Just HTML" mission panel, with an `onclick` handler which will be provided.
