@@ -6,4 +6,6 @@ The plan is for devs to clone the repo, run the web app, and follow the instruct
 
 Those generated pages will link back to specific Wiki pages.
 
+Enjoy.
+
 
