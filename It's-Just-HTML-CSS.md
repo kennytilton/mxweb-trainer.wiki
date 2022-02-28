@@ -28,7 +28,7 @@ Our new code goes where we see the comment, "Your code here."
 > You will see a lot of extra code just to show off a bit, including snazzy reactive code, none of which will make a lot of sense yet. Please ignore, or explore for ideas.
 
 ### writing the button code
-Some hints. In HTML, we would write the pseudo-code:
+Hint: In HTML, we would write the pseudo-code:
 
 ```
 <button onclick=helper/its-just-html-click-handler>
@@ -36,11 +36,7 @@ Some hints. In HTML, we would write the pseudo-code:
 </button>
 ```
 
-Note that the function `helper/find-and-set` is not itself the `onclick` event handler. Instead, it _returns_ the needed event handler. So we have to call it to get the `onclick` function.
-
-> n.b! We have to call `helper/find-and-set`!
-
-Another hint. A "hello, world" exercise might be to add a simpler bit of mxWeb DOM. Find "Your button code here" in the [source](https://github.com/kennytilton/mxweb-trainer/blob/main/cljs/src/main/mxweb_trainer/mission/just_html.cljs) and add:
+Another hint: A "hello, world" exercise might be to add a simpler bit of mxWeb DOM. Find "Your button code here" in the [source](https://github.com/kennytilton/mxweb-trainer/blob/main/cljs/src/main/mxweb_trainer/mission/just_html.cljs) and add:
 
 ```
 (span "Hi, Mom")
