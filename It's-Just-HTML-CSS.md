@@ -10,28 +10,28 @@
   * HTML: <_tag_ _attributes_\*> _content_* </_tag_>
   * mxWeb: (_tag_ [{_HTML-attributes\*_} [{_custom-attributes*_}]] _content_*)
 
-If you do not like mentally parsing [Bauckus-Naur](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form), the square brackets translate to all these being legal:
+If you do not like mentally parsing [Bauckus-Naur](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form), the square brackets above translate to all these being legal:
 
 * `(span "Hi, Mom!")`
 * `(span {:style "color:red"} "Hi, Mom!")`
 * `(span {} {:birthday "March 4, 1953"} "Hi, Mom!")`
 * ...but not `(span {} {:style "color:red"} "Hi, Mom!")` because mxWeb will not pass the `color` along to the DOM;
-* ...and `(span {:birthday "March 4, 1953"} "Hi, Mom!")` because mxWeb will not know how to tell the DOM about Mom's birthday.
+* ...and not `(span {:birthday "March 4, 1953"} "Hi, Mom!")` because mxWeb will not know how to tell the DOM about Mom's birthday.
 
 ### mission requirement
-To complete this mission, we need to add one button to the "It's Just HTML" mission panel, with an `onclick` handler which will be provided.
+To complete this mission, you need to add one button to the "It's Just HTML" mission panel, with an `onclick` handler which will be provided.
 
 The source code for this mission panel is [here](https://github.com/kennytilton/mxweb-trainer/blob/main/cljs/src/main/mxweb_trainer/mission/just_html.cljs).
 
 Our new code goes where we see the comment, "Your code here."
 
-> You will see a lot of extra code just to show off a bit, including snazzy reactive code, none of which will make a lot of sense yet. Please ignore, or explore if interested in where we are headed with reactive programming.
+> You will see a lot of extra code just to show off a bit, including snazzy reactive code, none of which will make a lot of sense yet. Please ignore, or explore for ideas.
 
 ### writing the button code
 Some hints. In HTML, we would write the pseudo-code:
 
 ```
-<button onclick=helper/find-and-set("dum-dum", "success", true)()>
+<button onclick=helper/its-just-html-click-handler>
    Accomplish Mission
 </button>
 ```

@@ -1,6 +1,6 @@
-In the [first mission](https://github.com/kennytilton/mxweb-trainer/wiki/It's-Just-HTML-CSS), we learned that mxWeb at bottom is just HTML and CSS. Yawn. 
+In the [first mission](https://github.com/kennytilton/mxweb-trainer/wiki/It's-Just-HTML-CSS), we learned that mxWeb is just thinly wrapped HTML and CSS. Yawn. 
 
-In this mission, we learn how to leverage the `Matrix` reactive engine to make applications dynamic. Effortlessly. No tedious Flux-pattern required. 
+In this mission, we learn how to leverage the `Matrix` reactive engine to make applications dynamic. Effortlessly. No Flux-pattern required. 
 
 Yay.
 
@@ -8,13 +8,11 @@ Yay.
 > Achieving simple GUI dynamism by using simple, reactive Matrix `Cells`.
 
 ### background
-This mission starter code already includes a working, reactive example: a DOM clock updating "magically" as the CLJS clock time gets reset under user control. 
-
-The "magic" is just mxWeb internals piping changes:
+This mission starter code already includes a working, reactive example: a DOM clock updating "magically" as the CLJS clock time gets reset under user control. The "magic" is just mxWeb internals piping state change:
 * _from_ MX proxy DIV and SPAN objects
 * _to_ the actual DOM.
 
-mxWeb is a hefty example of wrapping non-reactive things in what we call "glue code", so they will play well with reactive app code. We do this simply because reactive systems are so easy to build, so reliable, and so flexible; we want to use reactivity everywhere, but we need existing mechanisms to play along.
+mxWeb is a hefty example of wrapping non-reactive things in what we call "glue code", so those things will play well with reactive app code. We do this simply because reactive systems are so easy to build, so reliable, and so flexible; we want to use reactivity everywhere, but we need existing mechanisms to play along.
 
 Wrapping things ourselves is straightforward, and we will do so in a later mission.
 
