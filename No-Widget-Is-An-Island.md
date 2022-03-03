@@ -36,4 +36,6 @@ In the "Hello, Cells" intro, we deliberately stuck to one property of one widget
 
 ### mission requirements
 
+![No Wudget Is an island demo](https://github.com/kennytilton/mxweb-trainer/blob/main/images/no-islands.png)
+
 To accomplish this Mission, you will use Matrix search utilities to find the state you need for one widget amongst the state of other widgets. This will include both mutating arbitrary state (omnipotence) and keeping track of mutations (omnipotence) to display a widget according to the spec.
