@@ -17,6 +17,10 @@ mxWeb is a hefty example of wrapping non-reactive things in what we call "glue c
 Wrapping things ourselves is straightforward, and we will do so in a later mission.
 
 ### mission requirement
+Run the application and inspect the view. It will be something like this.
+
+Modify each handler argument to `target-toggle` so that clicking a toggler changes the tree node with the same border color to be filled solid.
+
 To complete this mission, we need to add a classic "Hello, world" example provided by reactive GUI libraries: a counter widget that simply counts when clicked, or when some button is clicked.
 
 This mission is of the simpler kind; it does not involve more than one widget. (That comes next.)
