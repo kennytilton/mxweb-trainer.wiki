@@ -41,7 +41,7 @@ As a rule, tree search just works. More below on this.
 #### JIT kids
 One wonderful surprise about tree search and formulaic kids can be observed if one traces the code with some print statements. 
 
-When a Matrix app starts up, there is only one model instance, the matrix root. It has a formula for its `kids`, and maybe other formulas. Matrix internals just kick these off in no particular order we need to worry about, and everything Just Works(tm). During app start-up, the app matrix is generated JIT as different formulas happen to traverse the app looking for state. 
+When a Matrix app starts up, there is only one model instance, the matrix root. It has a formula for its `kids`, and maybe other formulas. Matrix internals just kick these off in no particular order we need to worry about, and everything Just Works(tm). During app start-up, the app matrix is generated JIT as different formulas happen to traverse the app looking for state. Only thereafter do we see "push" dataflow from state change propagating to dependency chains formed during ap start up.
 
 There _is_ a lifecycle requirment here, that once a model instance is generate by a `kids` formula that it be immediately "awakened", meaning all its properties' formulas get evaluated, likely searching for other model instances and recursively kicking off new `kids` formulas -- gasp -- but it all Just Works(tm). We take that as a good sign.
 
