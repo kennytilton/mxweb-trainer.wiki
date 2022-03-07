@@ -1,11 +1,25 @@
-Welcome to the mxweb-trainer wiki!
+# Welcome to the mxWeb Trainer wiki.
 
-This is a WIP.
+We ourselves learn best from examples, and we all learn best by doing, so mxWeb Trainer combines in hybrid fashion:
 
-The plan is for devs to clone the repo, run the web app, and follow the instructions on the generated pages.
+* a working, exemplar web application;
+* carefully sequenced learning exercises; and
+* this Wiki. 
 
-Those generated pages will link back to specific Wiki pages.
+We will also be extending the woefully inadequate documentation of the Matrix and mxWeb libraries as we go.
+
+The plan is for devs to:
+
+1. clone this repo;
+1. run the web app;
+1. follow the instructions on the generated pages to complete a sequence of small "mission" exercises by...
+    1. following instructions in the source code; and
+    1. finding more guidance in specific Wiki pages linked to each mission.
+
+Anyone without time for coding can usefully just read the Wiki pages.
 
 Enjoy.
+
+> Heads up: we have little skill at CSS and no eye for design. We will get to those in time, but for now please pardon our appearance. Literally.
 
 
