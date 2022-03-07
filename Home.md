@@ -16,9 +16,9 @@ The plan is for devs to:
     1. following instructions in the source code; and
     1. finding more guidance in specific Wiki pages linked to each mission.
 
-Anyone without time for coding can usefully just read the Wiki pages.
+Anyone without time for coding can usefully just read the Wiki pages, or see the footer of this page for how to reach the author.
 
-Enjoy.
+Enjoy. 
 
 > Heads up: we have little skill at CSS and no eye for design. We will get to those in time, but for now please pardon our appearance. Literally.
 
