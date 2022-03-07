@@ -3,7 +3,7 @@ This is another easy mission of vital importance: using reactive formulas to mak
 #### easy...
 What makes this easy is that we already understand that properties can get their values from formulas. And the so-called `kids` property of a Matrix model object, unlike the `parent` property, can be fed by a formula.
 
-What we may not realize is that the `mxWeb` library understands how to maintain the DOM efficiently as the computed UI changes, so we can enjoy the same declarative freedom that ReactJS provides and just write state-sensitive code to build UIs.
+What we may not realize is that the `mxWeb` library understands how to maintain the DOM efficiently as the computed UI changes, so we can enjoy the same declarative freedom that ReactJS provides, without sweating unnecessary VDOM generation and DIFFing.
 
 #### ...but vital
 It perhaps goes without saying that a responsive GUI can be a great help to our users. We said it anyway.
