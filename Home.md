@@ -11,7 +11,7 @@ We will also be extending the documentation of the Matrix and mxWeb libraries as
 To get started:
 
 1. clone this repo;
-1. run the web app;
+1. run the web app by following [these instructions](https://github.com/kennytilton/mxweb-trainer/tree/main/cljs-trainer);
 1. follow the instructions on the generated pages to complete a sequence of small "mission" exercises by...
     1. following instructions in the source code; and
     1. finding more guidance in specific Wiki pages linked to each mission.
