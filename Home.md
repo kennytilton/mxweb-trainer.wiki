@@ -6,9 +6,9 @@ We ourselves learn best from examples, and we all learn best by doing, so mxWeb 
 * carefully sequenced learning exercises; and
 * this Wiki. 
 
-We will also be extending the woefully inadequate documentation of the Matrix and mxWeb libraries as we go.
+We will also be extending the documentation of the Matrix and mxWeb libraries as we go.
 
-The plan is for devs to:
+To get started:
 
 1. clone this repo;
 1. run the web app;
