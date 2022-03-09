@@ -21,9 +21,9 @@ If you do not like mentally parsing [Bauckus-Naur](https://en.wikipedia.org/wiki
 ### mission requirement
 To complete this mission, you need to add one button to the "It's Just HTML" mission panel, with an `onclick` handler which will be provided.
 
-The source code for this mission panel is [here](https://github.com/kennytilton/mxweb-trainer/blob/a7676d6dc27ce09c047e48a6b5996087ad469238/cljs-trainer/src/main/mxweb_trainer/mission/its_just_html.cljs#L43).
+The source code for this mission panel is [here](https://github.com/kennytilton/mxweb-trainer/blob/a7676d6dc27ce09c047e48a6b5996087ad469238/cljs-trainer/src/main/mxweb_trainer/mission/its_just_html.cljs).
 
-Our new code goes where we see the comment, "Your code here."
+Our new code goes [where we see the comment, "Your code here."](https://github.com/kennytilton/mxweb-trainer/blob/4861108bc74977b815a3048f110f5af9bc376b86/cljs-trainer/src/main/mxweb_trainer/mission/m005_just_html/core.cljs#L22)
 
 > You will see a lot of extra code just to show off a bit, including snazzy reactive code, none of which will make a lot of sense yet. Please ignore, or explore for ideas.
 
