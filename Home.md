@@ -16,7 +16,7 @@ To get started:
     1. following instructions in the source code; and
     1. finding more guidance in specific Wiki pages linked to each mission.
 
-Anyone without time for coding can usefully just read the Wiki pages, or see the footer of this page for how to reach the author.
+Anyone too busy for the coding exercises can usefully just read the Wiki pages, or see the footer of this page on how to reach the author.
 
 Enjoy. 
 
