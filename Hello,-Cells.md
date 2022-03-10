@@ -17,10 +17,6 @@ mxWeb is a hefty example of wrapping non-reactive things in what we call "glue c
 Wrapping things ourselves is straightforward, and we will do so in a later mission.
 
 ### mission requirement
-Run the application and inspect the view. It will be something like this.
-
-Modify each handler argument to `target-toggle` so that clicking a toggler changes the tree node with the same border color to be filled solid.
-
 To complete this mission, we need to add a classic "Hello, world" example provided by reactive GUI libraries: a counter widget that simply counts when clicked, or when some button is clicked.
 
 This mission is of the simpler kind; it does not involve more than one widget. (That comes next.)
@@ -34,6 +30,6 @@ The counter should:
 
 The source code for this mission panel is [here](https://github.com/kennytilton/mxweb-trainer/blob/main/cljs/src/main/mxweb_trainer/mission/cells_intro.cljs).
 
-Our new code goes where we see the comment, "Your code here."
+Our new code goes [where we see the comment](https://github.com/kennytilton/mxweb-trainer/blob/4861108bc74977b815a3048f110f5af9bc376b86/cljs-trainer/src/main/mxweb_trainer/mission/m010_cells_intro/core.cljs#L94), "Your code here."
 
 Comments in the code will help you complete this mission.
