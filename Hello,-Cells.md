@@ -12,7 +12,7 @@ This mission starter code already includes a working, reactive example: a DOM cl
 * _from_ MX proxy DIV and SPAN objects
 * _to_ the actual DOM.
 
-mxWeb is a hefty example of wrapping non-reactive things in what we call "glue code", so those things will play well with reactive app code. We do this simply because reactive systems are so easy to build, so reliable, and so flexible; we want to use reactivity everywhere, but we need existing mechanisms to play along.
+mxWeb is a hefty example of wrapping non-reactive things in what we call "glue code", so those things will play well with reactive app code. We do this simply because reactive systems are so easy to build, so reliable, and so flexible that we want to use reactivity everywhere.
 
 Wrapping things ourselves is straightforward, and we will do so in a later mission.
 
