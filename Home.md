@@ -18,7 +18,7 @@ To get started:
 
 Anyone too busy for the coding exercises can:
 * usefully just read the Wiki pages;
-* check out an extensive [introduction]{https://github.com/kennytilton/matrix/wiki/introduction); or
+* check out an extensive [introduction](https://github.com/kennytilton/matrix/wiki/introduction); or
 * see the footer of this page on how to reach the author.
 
 Enjoy. 
