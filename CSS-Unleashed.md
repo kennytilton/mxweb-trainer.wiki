@@ -5,8 +5,6 @@ WIP. We'll see that, yes, we _do_ still just code CSS, but we do so with the pow
 Matrix-powered CSS means three wins:
 1. the full power of CLJS to cobble together our CSS;
 1. individual formulas for individual CSS attributes, making code easy to follow; and
-1. "co-location", meaning our CSS resides in the source with our component.
+1. "co-location", meaning our CSS resides in the source with our component. Sorry, Virginia, "separation of concerns" is almost always a mistake.
 
-Sorry, Virginia, "separation of concerns" can be a mistake.
-
-More soon.
+More RSN.
