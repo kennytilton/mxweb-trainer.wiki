@@ -19,7 +19,7 @@ The problem here is a lack of granularity. The `diff` has to punt when it sees a
 > Fun note: the React team now thinks they picked the wrong name. Indeed, they now expressly reject the reactive paradigm. It should have been _ScheduleJS_, they say, because they want to control when things get updated.
 
 ### mission requirements
-Look in the `m40_kids_dyno_mite.core` source for "Your code here" and add code to:
+Look in the `m20_kids_dyno_mite.core` source for "Your code here" and add code to:
 * pull the current value from the "Spell me" `input`;
   * Hint: you want the property `value` of the widget named `:word-to-spell`
 * convert the word to a list of SPANs, one per letter;
