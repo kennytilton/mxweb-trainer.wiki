@@ -17,6 +17,8 @@ What makes this profound is that:
 
 When writing formulas or event handlers, the world is our oyster.
 
+> Someone asked about multiple Matrixes in one app, so we quickly implemented that. See the "Multi MX" faux debugger code.
+
 ### lesson objective
 Simply learn to navigate the Matrix tree of _models_, using provided utilities or writing your own.
 
@@ -25,7 +27,7 @@ ReactJS introduced the world to declarative GUIs, yay, but tightly constrained t
 
 The simple fact is that powerful GUIs mean sharing state, because different widgets often reflect the same state; e.g., a "delete" button will be disabled or not even visible if nothing to delete has been selected. This was the first thing we wanted to do with ReactJS and it did not go well because, in our design, the garbage can delete icon was in a toolbar, not sitting on the ToDo item as specified in the [TodoMVC spec](https://todomvc.com/). 
 
-React "props" were great for customizing reusable widgets, but not for passing around _changing_ information _as the user worked_. They tried passing around callbacks so widgets could work together, and conceived but discouraged `context`, but it was all awkward. 
+React "props" were great for customizing reusable widgets, but not for passing around _changing_ information _as the user worked_. They tried passing around callbacks so widgets could work together, and conceived but discouraged `context`, but it was all awkward, boilerplate-y and brittle in the face of refactoring.
 
 Enter Flux with global stores of state acted on by a limited number of `actions` and with derived state computed in a strictly uni-directional flow. Flux led to Redux, Vuex, and others. That worked and was a prima facie good way of dividing and conquering GUI app complexity, but was cumbersome and verbose. So now they have [Redux Toolkit](https://redux-toolkit.js.org/) and [hooks](https://reactjs.org/docs/hooks-intro.html) and have let context out of jail.
 
