@@ -14,7 +14,8 @@ To get started:
 1. run the web app by following [these instructions](https://github.com/kennytilton/mxweb-trainer/tree/main/cljs-trainer);
 1. follow the instructions on the generated pages to complete a sequence of small "mission" exercises by...
     1. following instructions in the source code; and
-    1. finding more guidance in specific Wiki pages linked to each mission.
+    1. finding more guidance in specific Wiki pages linked to by each mission.
+    1. ps. Links to mission-specific source and Wiki pages will be in the app control bar.
 
 Anyone too busy for the coding exercises can:
 * usefully just read the Wiki pages;
