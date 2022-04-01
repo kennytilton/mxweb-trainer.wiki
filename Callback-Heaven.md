@@ -1,15 +1,15 @@
-We ourselves were surprised to discover that reactive state eliminates the problem of ["Callback Hell"](http://callbackhell.com/). Yay. The cure comes in two steps:
+We ourselves were surprised to discover that reactive state eliminates the problem of ["Callback Hell"](http://callbackhell.com/). Yay. The cure comes in three steps:
 
-* the Matrix approach involves making _everything_ reactive;
-* we make a reactive _proxy_ XHR for any XHR we want to make; and
+* in general, the Matrix "all-in" approach works by making _everything_ reactive;
+* specifically, we make a reactive _proxy_ XHR for any XHR we want to make; and
 * the async response to a real XHR then becomes just another external state arrival, like a GUI user's mouse click.
 
 Let us get to the mission.
 
 ### lesson objectives
-1. Specifically, learn how to use the mxXHR proxy Matrix type `tiltontec.mxxhr.core/xhr`.
-
-1. In general, grok that async and reactive are made for each other.
+1. learn how to use the mxXHR proxy Matrix type `tiltontec.mxxhr.core/xhr`;
+1. grok that async and reactive are made for each other; and
+1. grok the need to wrap X in a Matrix model so X can play the reactive game.
 
 ### background
 We have already seen that Matrix `model` properties can be reactive "inputs", meaning they can accept new state from outside the overall matrix tree. It cannot be formulas all the way down.
