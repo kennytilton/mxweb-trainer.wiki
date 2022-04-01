@@ -9,16 +9,19 @@ Let us get to the mission.
 ### lesson objectives
 1. learn how to use the mxXHR proxy Matrix type `tiltontec.mxxhr.core/xhr`;
 1. grok that async and reactive are made for each other; and
-1. grok the need to wrap X in a Matrix model so X can play the reactive game.
+1. get a first look at wrapping something (an XHR) so it can play with the other reactive kids.
 
 ### background
 We have already seen that Matrix `model` properties can be reactive "inputs", meaning they can accept new state from outside the overall matrix tree. It cannot be formulas all the way down.
+
+We also understand that any formulaic Cell that simply _reads_ an input Cell will be re-run automatically when the input cell changes.
 
 This turns out to solve async programming trivially, as long as we can take standard XHRs and teach them to be reactive. This brings us to the most important skill a Matrix programmer develops: wrapping un-reactive things in new Matrix model types that _are_ reactive.
 
 The good news for this mission is that Matrix includes a serviceable XHR proxy we call [mxXHR](https://github.com/kennytilton/matrix/tree/main/cljs/mxxhr). Somewhat simplified:
 
-```(defn make-xhr [uri body-parser send?]
+```
+(defn make-xhr [uri body-parser send?]
     (apply make
       :type :tiltontec.mxxhr.core/xhr
       :uri uri
@@ -41,7 +44,7 @@ A reactive observer on the `:send?` property takes care of actually sending the 
       (xhr-send me)))
 ```
 
-Now the rest of the reactive Matrix can reactively read the `:response`, and change shape when it goes from nil to a response.
+Now the rest of the reactive Matrix can reactively read the `:response`, and change shape when it goes from nil to a response. For example:
 
 ```
 (h3 {:content (cF (when-let [ae-response (mget some-XHR :response)]
