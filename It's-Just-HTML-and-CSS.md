@@ -1,4 +1,3 @@
-# Mission Instructions
 ### lesson objective
 > `mxWeb` is just thinly wrapped HTML/CSS.
 
