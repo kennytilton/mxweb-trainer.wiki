@@ -33,7 +33,7 @@ The good news for this mission is that Matrix includes a serviceable XHR proxy w
 
 That creates the proxy XHR. Note the two `cI` input properties:
 
-* `:send?` is an input in case we want to defer sending the XHR;
+* `:send?` is an input in case we want to defer sending the XHR. Then we would start it at `false` and then `mset!` it to `true` when we like;
 * `:response` will be set by the actual XHR handler when the response or error is returned;
 
 A reactive observer on the `:send?` property takes care of actually sending the XHR:
@@ -47,12 +47,29 @@ A reactive observer on the `:send?` property takes care of actually sending the 
 Now the rest of the reactive Matrix can reactively read the `:response`, and change shape when it goes from nil to a response. For example:
 
 ```
-(h3 {:content (cF (when-let [ae-response (mget some-XHR :response)]
+(h3 {:content (cF (when-let [ae-response (mget (mget me :lookup) :response)]
                     (if (= 200 (:status ae-response))
                       "Adverse Events Found"
-                      "No adverse events reported to FDA")))})
+                      "No adverse events reported to FDA")))}
+    {:lookup (cF (make-xhr etc etc))})
 ```
 
+### mission requirements
+* When the user enters a word, by pressing Enter or navigating away, look the word up on the OpenFDA Adverse Events database to see if any AEs have been reported that link to that word. Almost everything, by the way, returns "hits";
+* if no hits are returned, say so;
+* if hits are returned, list them.
+
+We will provide a bunch of code so you can just think about Matrix, not the OpenFDA API.
+
+### writing the code
+The starting source for this mission is in [m022-callback-heaven](https://github.com/kennytilton/mxweb-trainer/blob/main/cljs-trainer/src/main/mxweb_trainer/mission/m022_callback_heaven/core.cljs). 
+
+Look for "Your code here #1". Here, you need to use the suggested code to make a reactive XHR proxy to look up whatever the user entered and bind that to the `:ae-lookup` property. The remaining work for you:
+
+1. navigate to the input field and get its `:value` property;
+  1. to get the widget `me`, this ^^^ must be done in a `cF` formulaic cell;
+1. if the input drug name value is not blank...
+  1. ...create the proxy XHR from the supplied code.
 
 
 
