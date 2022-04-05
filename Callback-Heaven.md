@@ -33,7 +33,7 @@ The good news for this mission is that Matrix includes a serviceable XHR proxy w
 
 That creates the proxy XHR. Note the two `cI` input properties:
 
-* `:send?` is an input in case we want to defer sending the XHR. Then we would start it at `false` and then `mset!` it to `true` when we like;
+* `:send?` is an input in case we want to defer sending the XHR. Then we would start it at `false` and, when ready to do the lookup, `mset!` it to `true`;
 * `:response` will be set by the actual XHR handler when the response or error is returned;
 
 A reactive observer on the `:send?` property takes care of actually sending the XHR:
@@ -44,7 +44,7 @@ A reactive observer on the `:send?` property takes care of actually sending the 
       (xhr-send me)))
 ```
 
-Now the rest of the reactive Matrix can reactively read the `:response`, and change shape when it goes from nil to a response. For example:
+Now the rest of the reactive Matrix can read the `:response` and, when it goes from nil to a response, react accordingly. For example, with a single component both generating the XHR and reacting to it:
 
 ```
 (h3 {:content (cF (when-let [ae-response (mget (mget me :lookup) :response)]
@@ -55,7 +55,7 @@ Now the rest of the reactive Matrix can reactively read the `:response`, and cha
 ```
 
 ### mission requirements
-* When the user enters a word, by pressing Enter or navigating away, look the word up on the OpenFDA Adverse Events database to see if any AEs have been reported that link to that word. Almost everything, by the way, returns "hits";
+* When the user enters a word, by pressing Enter or navigating away, look the word up on the OpenFDA Adverse Events database to see if any AEs linked to that word have been reported. Almost everything, by the way, returns "hits";
 * if no hits are returned, say so;
 * if hits are returned, list them.
 
@@ -70,6 +70,14 @@ Look for "Your code here #1". Here, you need to use the suggested code to make a
   1. to get the widget `me`, this ^^^ must be done in a `cF` formulaic cell;
 1. if the input drug name value is not blank...
   1. ...create the proxy XHR from the supplied code.
+
+Now look for "Your code here #2". That section is heavily commented, and even includes the code to navigate to the component holding the XHR as the property `:ae-lookup`. You just need to build the HTML/CSS to display the three cases:
+
+1. lookup not yet sent;
+1. lookup sent but response not received; and
+1. lookup sent and response received, with or without AEs.
+
+Again, please follow the copious comments to complete this mission, using the helper utilities documented.
 
 
 
