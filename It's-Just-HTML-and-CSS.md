@@ -30,7 +30,7 @@ Our new code goes [where we see the comment, "Your code here."](https://github.c
 Hint: In HTML, we would write the pseudo-code:
 
 ```
-<button onclick=helper/its-just-html-click-handler>
+<button onclick=its-just-html-click-handler>
    Accomplish Mission
 </button>
 ```
