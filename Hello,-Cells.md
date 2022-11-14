@@ -1,8 +1,6 @@
 In the [first mission](https://github.com/kennytilton/mxweb-trainer/wiki/It's-Just-HTML-CSS), we learned that mxWeb is just thinly wrapped HTML and CSS. Yawn. 
 
-In this mission, we learn how to leverage the `Matrix` reactive engine to make applications dynamic. Effortlessly. No Flux-pattern required. 
-
-Yay.
+In this mission, we learn how to leverage the `Matrix` reactive engine to make applications dynamic. Effortlessly. No Flux-pattern required. Yay.
 
 ### lesson objective
 > Achieving simple GUI dynamism by using simple, reactive Matrix `Cells`.
