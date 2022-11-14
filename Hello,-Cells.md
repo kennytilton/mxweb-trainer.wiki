@@ -22,7 +22,7 @@ This mission is of the simpler kind; it does not involve more than one widget. (
 The counter should:
 * be a button;
 * the button label show how many times it has been clicked...
-  ** ...so it should start at zero;
+  * ...so it should start at zero;
 * the counter should be DOM-disabled when the count gets to three;
 * once disabled, the button label should show that it has maxxed out.
 
